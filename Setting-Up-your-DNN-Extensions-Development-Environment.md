@@ -74,7 +74,3 @@ If you wish to debug the project, select the "Debug" configuration and then sele
 Once you have successfully attached to the process, you will be able to debug the code using breakpoints, etc.  Once you are done debugging, click the "Stop Debugging" button.  Rebuilding the code will also stop the debugging process.
 
 In some cases, you may want to build the Extensions installation package so you can do a test install in another DNNPlatform instance.   To do this, select the "Release" configuration then rebuild the solution.   Once the solution has been successfully built, you should find a new installation package in the [DNNRoot]/DesktopModules/Extensions/packages directory.   
-
-##Have Questions?##
-
-If you have questions about the setup process, please review the [Extensions Development Environment Setup Thread](https://github.com/jbrunken/Extensions/issues/14).  If your question is not already covered, please add it.
