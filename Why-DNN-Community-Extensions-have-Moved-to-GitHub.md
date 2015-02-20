@@ -41,3 +41,5 @@ Here are a few links that can help you get up to speed with using Git & GitHub.
 - [GitHub for Beginners: Don’t Get Scared, Get Started. (Blog Post)](http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1)
 - [Collaboration with Git and GitHub (Video)](http://www.youtube.com/watch?v=SCZF6I-Rc4I)
 - [GitHub Training (YouTube Channel)](http://www.youtube.com/user/GitHubGuides?feature=watch)
+
+Note: This content was borrowed liberally from [this page](http://github.com/ActiveForums/ActiveForums/wiki/Why-Active-Forum-has-Moved-to-GitHub).
