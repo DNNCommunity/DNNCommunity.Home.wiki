@@ -11,3 +11,10 @@ Now create your repository
 ## Clone to your local disk
 * Copy the GitHub URL for the repository
 * Use your favorite tool to clone the repo (I use SourceTree)
+
+## Update your local repo
+* Copy the .gitignore fro the DNN.Platform repo (it better tuned to DNN)
+* Download the sources from the source tab of the CodePlex project
+* You now have a .zip with the latest project sources
+* Unzip the content into the local repo
+* Stage and commit the local repo to the Github repo
