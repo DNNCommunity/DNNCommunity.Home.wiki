@@ -18,3 +18,8 @@ Now create your repository
 * You now have a .zip with the latest project sources
 * Unzip the content into the local repo
 * Stage and commit the local repo to the Github repo
+
+## Create a release on GitHub
+* Use the latest version # of the Codeplex project
+* Download all files from that version from CodePlex
+* Upload those files to the release on Github
