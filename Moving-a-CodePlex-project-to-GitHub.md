@@ -32,3 +32,7 @@ Now create your repository
 ## Update CodePlex project
 * Change the CodePlex project home page with an instruction to point the user to the repo on GitHub
 * Change the CodePlex project title with **(moved to GitHub)**
+* Remove all team members (People/Manage team)
+
+## Wiki documentation on GitHub
+* If the CodePlex projects has documnentation, copy/paste that into the Wiki of the repo on GitHub
