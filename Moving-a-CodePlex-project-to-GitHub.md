@@ -24,3 +24,7 @@ Now create your repository
 * Use the latest version # of the Codeplex project
 * Download all files from that version from CodePlex
 * Upload those files to the release on Github
+
+## Create a new branch **development** 
+* Create a new branch **development** on your local repo
+* Push this branch to the repo on Github (origin)
