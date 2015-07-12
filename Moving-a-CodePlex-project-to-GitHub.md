@@ -28,3 +28,7 @@ Now create your repository
 ## Create a new branch **development** 
 * Create a new branch **development** on your local repo
 * Push this branch to the repo on Github (origin)
+
+## Update CodePlex project
+* Change the CodePlex project home page with an instruction to point the user to the repo on GitHub
+* Change the CodePlex project title with **(moved to GitHub)**
