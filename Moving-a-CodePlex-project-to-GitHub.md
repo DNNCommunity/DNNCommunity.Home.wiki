@@ -1,4 +1,5 @@
-# Steps to follow
+Follow the steps outlined below
+
 ## Create the Repository on GitHub
 * Standard repo name: DNN.XXXXX, where XXXXX is your module name
 * Use a short description
