@@ -1,4 +1,4 @@
-In order to facilitate collaborative development on the Active Forums project, a clear and consistent branching strategy has been adopted. This strategy consists of maintaining two permanent branches in each main Git repository: *master*, which represents code that is assumed to be in a release-ready state, and *develop*, which contains work to be incorporated into the "next release". However, there are a number of important supporting branches that will only live for a limited amount of time, including feature branches, production hotfix branches, and specific release branches. Though they are normal Git branches, they differ significantly in the way they are used in the development process.
+In order to facilitate collaborative development on any DNN project, a clear and consistent branching strategy has been adopted. This strategy consists of maintaining two permanent branches in each main Git repository: *master*, which represents code that is assumed to be in a release-ready state, and *develop*, which contains work to be incorporated into the "next release". However, there are a number of important supporting branches that will only live for a limited amount of time, including feature branches, production hotfix branches, and specific release branches. Though they are normal Git branches, they differ significantly in the way they are used in the development process.
 
 ###The Permanent Branches###
 
@@ -18,7 +18,7 @@ Each has a special purpose and strict rules governing origination and merge targ
 
 ###Working with your GitHub fork###
 
-Active Forums contributors must work directly with their private forks on GitHub. Here is the suggested way to prepare your local repository (example uses Git Bash).
+Project contributors must work directly with their private forks on GitHub. Here is the suggested way to prepare your local repository (example uses Git Bash for a project named ActiveForums).
 
 ```shell
 $ cd YourDotNetNukePath/DesktopModules
