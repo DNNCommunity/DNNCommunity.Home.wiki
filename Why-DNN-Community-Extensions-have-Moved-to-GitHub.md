@@ -14,7 +14,7 @@ It's this "ease of collaboration" that makes GitHub so attractive for a project 
 
 There is still one thing that CodePlex offers that GitHub doesn’t: Integration with DNN's extension gallery.   We will continue to post major releases to Codeplex so that they appear in the gallery.   However, all other project activity should now occur in our GitHub repository.
 
-##How You Can Help!##
+# How You Can Help!
 
 1.  If there are existing bugs or feature requests that you would like to see addressed, please take a few minutes to add them to the issues page on our GitHub repository.   It will not be practical for us to import all of the old issues from CodePlex and many of them are duplicates, fixed or outdated anyway.
 
@@ -24,11 +24,11 @@ There is still one thing that CodePlex offers that GitHub doesn’t: Integration
 
 4. Take a few minutes to learn about Git/GitHub.  You may be surprised how easy it is to contribute changes to the project even if you aren’t a programmer. For example,  lets say find a typo in the project.   You can then use the search tool to find where the typo occurs in the source.  You can then correct the typo in your own “fork” of the source and then submit the change back to the project.   All of this can be done via the GitHub web ui without having to have any source code or developer tools on your own computer.  It sounds a bit scary, but it’s actually quite simple.
 
-##Helpful Links##
+# Helpful Links
 
 Here are a few links that can help you get up to speed with using Git & GitHub.
 
-###Git:###
+## Git
 
 - [Git Basics (Videos)](http://git-scm.com/videos) 
 - [Try Git (Interactive Tutorial)](http://try.github.io/levels/1/challenges/1)
@@ -36,7 +36,7 @@ Here are a few links that can help you get up to speed with using Git & GitHub.
 - [Pro Git (Free Online Book)](http://git-scm.com/book)
 - [Git GUI Downloads](http://git-scm.com/downloads/guis)
 
-###GitHub:###
+## GitHub
 
 - [GitHub for Beginners: Don’t Get Scared, Get Started. (Blog Post)](http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1)
 - [Collaboration with Git and GitHub (Video)](http://www.youtube.com/watch?v=SCZF6I-Rc4I)
