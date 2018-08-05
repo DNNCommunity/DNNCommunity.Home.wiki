@@ -1,12 +1,12 @@
 In order to facilitate collaborative development on any DNN project, a clear and consistent branching strategy has been adopted. This strategy consists of maintaining two permanent branches in each main Git repository: *master*, which represents code that is assumed to be in a release-ready state, and *develop*, which contains work to be incorporated into the "next release". However, there are a number of important supporting branches that will only live for a limited amount of time, including feature branches, production hotfix branches, and specific release branches. Though they are normal Git branches, they differ significantly in the way they are used in the development process.
 
-###The Permanent Branches###
+# The Permanent Branches
 
 The master branch should be familiar to any Git user, representing the stable, production-ready code in the repository. In our process, we maintain another branch with an infinite lifetime, develop. You can think of this as the "integration branch" where all changes are delivered for the next release.
 
 When the code in develop reaches a stable point and is ready to be released, all of the changes will be merged back to the master branch and tagged with a release number. Each merge commit back to master represents a release, by definition.
 
-###Supporting Branches###
+# Supporting Branches
 
 There are a number of supporting branches in our process that are used to aid in collaborative development of bugfixes, translation updates, features, preparing releases, and quickly applying patches to production releases. These branches are referred to as:
 
@@ -16,7 +16,7 @@ There are a number of supporting branches in our process that are used to aid in
 
 Each has a special purpose and strict rules governing origination and merge targets, but are otherwise normal Git branches.
 
-###Working with your GitHub fork###
+# Working with your GitHub fork
 
 Project contributors must work directly with their private forks on GitHub. Here is the suggested way to prepare your local repository (example uses Git Bash for a project named ActiveForums).
 
@@ -53,7 +53,7 @@ Note however, that the push is mainly for show, as the permanent branches should
 
 Also note the --ff-only flag ensures that only fast-forward merges are performed (in case you accidentally do commit to the main branches on your fork without realizing it).
 
-###Feature Branches###
+# Feature Branches
 
 * May branch from: develop
 * Naming convention: anything except master, develop, release-, or hotfix-
@@ -62,7 +62,7 @@ Feature branches are used to develop a specific new feature (or set of features)
 
 Feature branches typically exist in developer forks, and only for sharing purposes, not in the "blessed", or upstream repository.
 
-###Creating a Feature Branch###
+# Creating a Feature Branch
 
 When starting work on a new feature, branch off from the develop branch.
 
